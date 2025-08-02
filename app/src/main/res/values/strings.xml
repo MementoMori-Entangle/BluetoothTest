@@ -1,0 +1,25 @@
+<resources>
+    <string name="spp_connect_success">SPP接続成功</string>
+    <string name="ble_connect_success">BLE接続成功</string>
+    <string name="ble_connect_success_discovering">BLE接続成功 サービス探索中...</string>
+    <string name="service_discovery_permission_denied">サービス探索権限がありません</string>
+    <string name="service_discovery_security_exception">サービス探索でSecurityException</string>
+    <string name="cancel_discovery_security_exception">Bluetooth探索キャンセルでSecurityException</string>
+    <string name="spp_security_exception">SPP接続でSecurityException</string>
+    <string name="spp_permission_denied">SPP接続権限がありません</string>
+    <string name="connection_failed">接続失敗: %1$s</string>
+    <string name="ble_disconnected">BLE切断</string>
+    <string name="ble_service_discovered">BLEサービス発見・接続完了</string>
+    <string name="characteristic_not_found">キャラクタリスティック未発見</string>
+    <string name="service_discovery_failed">サービス探索失敗</string>
+    <string name="service_discovery_permission_not_found">サービス発見権限がありません</string>
+    <string name="service_discovery_security_exception2">サービス発見でSecurityException</string>
+    <string name="ble_mode">BLEモード</string>
+    <string name="status">状態</string>
+    <string name="input_hint">送信データ</string>
+    <string name="connect">接続</string>
+    <string name="send">送信</string>
+    <string name="app_name">BluetoothTest</string>
+    <string name="write_property">WRITE=</string>
+    <string name="write_no_response_property">WRITE_NO_RESPONSE=</string>
+</resources>
